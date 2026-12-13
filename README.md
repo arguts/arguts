@@ -1,13 +1,12 @@
 ![arguts · UI design and frontend](./header.svg)
 
-I'm a programming student looking for an **internship in UI design or frontend development**. I like working on the details that help people make a decision, like spotting an overdue task or comparing both sides of a trade.
+I'm a programming student looking for an **internship in UI design or frontend development**. I design interfaces and help build them with **Angular** and **TypeScript**.
 
-### Team projects
+### Interface design
 
-My main role on both projects was interface design. I also helped implement parts of the frontend in **Angular** and **TypeScript**.
+**Item trading prototype** · Team project
 
-- **Task board** · Our team built a board in Latvian and English. Each card shows the deadline and assignee so you can see what's due and who's responsible without opening the task.
-- **Item trading prototype** · I designed trading pages and item cards. The offer view separates what you give from what you receive, and the inbox groups offers by status.
+I designed the trading pages and item cards and helped implement parts of the frontend. The offer view separates what you give from what you receive, so you can compare both sides before accepting a trade.
 
 ### Code you can run
 
